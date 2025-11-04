@@ -24,7 +24,7 @@ Si vale 0 son totalmente diferentes
 Si vale -1 opuestos
 
 Pearson
-Evaluac la correlacion lineal (Tendencia compartida)
+Evaluar la correlacion lineal (Tendencia compartida)
                     SUM(Xi - X')(Yi - Y')
             r = --------------------------------
                 RAIZ(SUM(Xi-X')^2 SUM(Yi- Y')^2)
@@ -33,7 +33,7 @@ Evaluac la correlacion lineal (Tendencia compartida)
 import numpy as np
 
 # Datos Base
-ratins = np.array([
+ratings = np.array([
     [5, 3, 0, 1],
     [4, 0 ,0, 1],
     [1, 1, 0, 5],
@@ -53,3 +53,18 @@ def similitud_coseno(a, b):
 # Similitud de pearson
 def similitud_pearson(a, b):
     a_mean = a[a > 0].mean() if np.any(a > 0) else 0
+    b_mean = b[b > 0].mean() if np.any(b > 0) else 0
+    a_centered = np.where(a > 0, a - a_mean, 0)
+    b_centered = np.where(b > 0, b - b_mean, 0)
+    numerador = np.sum(a_centered * b_centered)
+    denominador = np.sqrt(np.sum(a_centered**2) * np.sum(b_centered**2))
+    if denominador == 0:
+        return 0
+    return numerador / denominador
+
+n_usuarios = ratings.shape[0]
+for i in range(n_usuarios):
+    for j in range(i + 1, n_usuarios):
+        sim_cos = similitud_coseno(ratings[i], ratings[j])
+        sim_pearson = similitud_pearson(ratings[i], ratings[j])
+        print(f"Sim(U{i+1}, U{j+1}) -> Coseno: {sim_cos: .3f} | Pearson: {sim_pearson: .3f}")
