@@ -1,0 +1,66 @@
+---------- Bloque 1 — Lógica algorítmica real
+
+Objetivo: crear algoritmos desde cero, sin depender de soluciones externas.
+
+Retos:
+
+Pathfinding (A* o Dijkstra)
+Implementa un algoritmo para encontrar la ruta más corta en una matriz con obstáculos.
+💡 Aplica grafos, heurísticas y estructuras de prioridad (heapq).  :Done:
+
+Sudoku Solver
+Resuelve un Sudoku usando backtracking.
+💡 Entrena recursividad y optimización lógica.
+
+Compresor de texto (tipo Huffman)
+Crea un compresor y descompresor simple con árboles binarios.
+💡 Usa diccionarios, colas de prioridad y estructuras de árbol.
+
+Sistema de recomendación básico
+Calcula similitud entre usuarios o productos (coseno o Pearson).
+💡 Usa numpy o álgebra lineal pura.
+
+----------🔹 Bloque 2 — Algoritmos + estructuras
+
+Objetivo: trabajar estructuras manualmente y mejorar tu capacidad analítica.
+
+Retos:
+
+Implementa una lista enlazada, pila, cola y árbol binario desde cero.
+Crea un ordenamiento híbrido (mezcla merge sort y quicksort).
+Implementa un hashmap con manejo de colisiones por encadenamiento.
+Sistema de caché tipo LRU Cache con OrderedDict o estructura propia.
+
+----------🔹 Bloque 3 — Librerías avanzadas (problemas reales)
+
+Objetivo: combinar lógica + librerías del mundo real.
+
+Retos:
+Análisis de logs masivos (pandas + regex)
+Leer miles de líneas, agrupar por IP o error, detectar patrones.
+Simulador de tráfico o agentes (matplotlib + random)
+Simula movimiento aleatorio de autos o partículas.
+Web scraper robusto (requests + BeautifulSoup + asyncio)
+Obtener datos de varias páginas en paralelo y guardar en CSV.
+Mini API REST con FastAPI
+Endpoints que implementan algún algoritmo (por ejemplo, validación de texto o análisis de sentimientos).
+
+----------🔹 Bloque 4 — Retos de optimización y rendimiento
+
+Objetivo: que aprendas a medir y mejorar eficiencia.
+Retos:
+Compara la velocidad entre distintos algoritmos (O(n²) vs O(n log n)).
+Implementa un multithreading o asyncio para tareas concurrentes.
+Optimiza un código usando profiling y caching (functools.lru_cache).
+Programa un pequeño motor de simulación física (colisiones, gravedad).
+
+----------🔹 Bloque 5 — Proyecto integrador avanzado
+
+Objetivo: unir lógica, datos y arquitectura.
+
+Ideas:
+Motor de recomendación musical o de películas con FastAPI + pandas.
+Sistema de planificación inteligente (tipo calendar AI).
+Juego por consola con IA enemiga básica.
+Analizador de texto inteligente que aprende de tus archivos.
+Dashboard de optimización de algoritmos (gráficos + comparativas).
